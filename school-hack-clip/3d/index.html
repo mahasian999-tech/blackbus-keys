@@ -1,0 +1,18 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>school hack 3d</title>
+<style>
+html,body{margin:0;background:#000;overflow:hidden}
+#wrap{position:relative;width:720px;height:1280px}
+canvas{display:block}
+#title{position:absolute;left:24px;right:24px;top:36px;height:92px;border:5px solid #ffe650;border-radius:20px;background:#000;color:#ffe650;
+ font:700 38px/92px Loma,Garuda,sans-serif;text-align:center;white-space:nowrap}
+#cap{position:absolute;left:0;right:0;top:900px;text-align:center;color:#fff;font:700 62px/1.2 Loma,Garuda,sans-serif;
+ -webkit-text-stroke:12px #111;paint-order:stroke fill;transform-origin:50% 50%}
+#end{position:absolute;left:70px;right:70px;top:380px;height:170px;border:5px solid #fff;border-radius:26px;background:#000;color:#ffe650;
+ font:700 84px/170px Loma,Garuda,sans-serif;text-align:center;display:none}
+#flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none}
+</style></head>
+<body><div id="wrap"><div id="title">เมื่อผมแฮ็กได้ทุกอย่างในโรงเรียน</div><div id="cap"></div><div id="end">ฝันก็ยังดี…</div><div id="flash"></div></div>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js"}}</script>
+<script type="module" src="scene.js"></script>
+</body></html>
